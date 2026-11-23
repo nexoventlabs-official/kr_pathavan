@@ -1,0 +1,20 @@
+{
+  "name": "kr-pathavan-trading-company",
+  "version": "1.0.0",
+  "description": "KR PATHAVAN TRADING COMPANY official web landing page and wholesale store (krpathavantc.com)",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -s .",
+    "dev": "npx serve -s ."
+  },
+  "keywords": [
+    "kr-pathavan-trading-company",
+    "krpathavantc",
+    "cashew-nuts",
+    "nilgiris-tea",
+    "sports-medals",
+    "institutional-supply"
+  ],
+  "author": "KR Pathavan Trading Company",
+  "license": "MIT"
+}
