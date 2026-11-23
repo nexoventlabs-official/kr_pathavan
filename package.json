@@ -4,8 +4,9 @@
   "description": "KR PATHAVAN TRADING COMPANY official web landing page and wholesale store (krpathavantc.com)",
   "main": "index.html",
   "scripts": {
-    "start": "npx serve -s .",
-    "dev": "npx serve -s ."
+    "build": "node build.js",
+    "start": "node server.js",
+    "dev": "node server.js"
   },
   "keywords": [
     "kr-pathavan-trading-company",
