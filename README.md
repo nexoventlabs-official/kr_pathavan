@@ -1,6 +1,6 @@
 # KR PATHAVAN TRADING COMPANY
 
-Official modern web landing page and product showcase for **KR PATHAVAN TRADING COMPANY** ([krpathavantc.com](https://krpathavantc.com/)).
+Official modern web landing page and product showcase for **KR PATHAVAN TRADING COMPANY** ([krpathavan.store](https://krpathavan.store/)).
 
 ![KR PATHAVAN TRADING COMPANY Banner](images/hero-banner.png)
 
@@ -8,12 +8,10 @@ Official modern web landing page and product showcase for **KR PATHAVAN TRADING 
 
 - **Company Name:** KR PATHAVAN TRADING COMPANY
 - **Founder:** Mr. Karthickrajan (Established 2021)
-- **Headquarters:** 43-A, Ulkottai Road, Pappankulam, Jayankondam, Udayarpalayam (Tk), Ariyalur (Dt), Tamil Nadu – 621802, India
-- **GST No:** `33JDRPK3484F1Z4`
-- **IE Code:** `JDPRK3484F`
-- **FSSAI No:** `22433401000281`
+- **Headquarters:** NO 5, PATHAVAN TRADING COMPANY, 5th Cross Thirunagar, Jayankondam, Udayarpalayam TK, Tiruchirappalli – 621082, Tamil Nadu, India
+- **Website:** https://krpathavan.store
 - **Phone / WhatsApp:** +91 9994276190 / +91 9360428764
-- **Email:** krpathavantradingcompany7@gmail.com / skkarthick1997@gmail.com
+- **Email:** contact@krpathavan.store / ajaygali369@gmail.com
 
 ---
 
@@ -68,4 +66,4 @@ npx serve .
 
 ## 📄 License & Copyright
 
-Copyright © 2026 | **krpathavantc.com** | **KR PATHAVAN TRADING COMPANY**. All Rights Reserved.
+Copyright © 2026 | **KR PATHAVAN TRADING COMPANY**. All Rights Reserved.

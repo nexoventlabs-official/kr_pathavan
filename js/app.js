@@ -212,13 +212,11 @@ const COMPANY_CONFIG = {
   phone1_display: '+91 9994276190',
   phone2: '+919360428764',
   phone2_display: '+91 9360428764',
-  email1: 'krpathavantradingcompany7@gmail.com',
-  email2: 'skkarthick1997@gmail.com',
-  address: '43-A, Ulkottai Road, Pappankulam, Jayankondam, Udayarpalayam (Tk), Ariyalur (Dt), Tamil Nadu – 621802, India',
-  gst: '33JDRPK3484F1Z4',
-  ie_code: 'JDPRK3484F',
-  fssai: '22433401000281',
-  website: 'https://krpathavantc.com'
+  email1: 'contact@krpathavan.store',
+  email2: 'ajaygali369@gmail.com',
+  address: 'NO 5, PATHAVAN TRADING COMPANY, 5th Cross Thirunagar, Jayankondam, Udayarpalayam TK, Tiruchirappalli – 621082, India',
+  domain: 'krpathavan.store',
+  website: 'https://krpathavan.store'
 };
 
 // Initialize Application
@@ -555,7 +553,7 @@ function buyOnWhatsApp(productId) {
   const prod = PRODUCTS.find(p => p.id === productId);
   if (!prod) return;
 
-  const message = `Hello *KR Pathavan Trading Company*,\nI am interested in ordering:\n\n*Product:* ${prod.name}\n*Price:* ₹${prod.price.toLocaleString('en-IN')} (Offer Price)\n*Reference:* https://krpathavantc.com\n\nPlease let me know availability, bulk pricing, and delivery timeline to my address.`;
+  const message = `Hello *KR Pathavan Trading Company*,\nI am interested in ordering:\n\n*Product:* ${prod.name}\n*Price:* ₹${prod.price.toLocaleString('en-IN')} (Offer Price)\n*Website:* https://krpathavan.store\n\nPlease let me know availability, bulk pricing, and delivery timeline to my address.`;
   const encoded = encodeURIComponent(message);
   window.open(`https://wa.me/${COMPANY_CONFIG.phone1}?text=${encoded}`, '_blank');
 }
@@ -612,7 +610,7 @@ function openProductModal(productId) {
             </button>
           </div>
           <div class="text-[11px] text-center text-slate-500">
-            GST Registered: 33JDRPK3484F1Z4 • All India Delivery • Safe Payments
+            Premium Wholesale Quality • All India Delivery • Safe Payments
           </div>
         </div>
       </div>

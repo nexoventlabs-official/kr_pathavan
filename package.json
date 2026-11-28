@@ -1,7 +1,7 @@
 {
   "name": "kr-pathavan-trading-company",
   "version": "1.0.0",
-  "description": "KR PATHAVAN TRADING COMPANY official web landing page and wholesale store (krpathavantc.com)",
+  "description": "KR PATHAVAN TRADING COMPANY official web landing page and wholesale store (krpathavan.store)",
   "main": "index.html",
   "scripts": {
     "build": "node build.js",
@@ -10,7 +10,7 @@
   },
   "keywords": [
     "kr-pathavan-trading-company",
-    "krpathavantc",
+    "krpathavan-store",
     "cashew-nuts",
     "nilgiris-tea",
     "sports-medals",
