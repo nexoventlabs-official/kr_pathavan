@@ -19,6 +19,12 @@ const MIME = {
 const server = http.createServer((req, res) => {
   let cleanUrl = decodeURIComponent(req.url.split('?')[0]);
   if (cleanUrl === '/' || cleanUrl === '') cleanUrl = '/index.html';
+  else if (!path.extname(cleanUrl)) {
+    const htmlCandidate = path.join(__dirname, `${cleanUrl}.html`);
+    if (fs.existsSync(htmlCandidate)) {
+      cleanUrl = `${cleanUrl}.html`;
+    }
+  }
   const filePath = path.join(__dirname, cleanUrl);
 
   fs.stat(filePath, (err, stats) => {

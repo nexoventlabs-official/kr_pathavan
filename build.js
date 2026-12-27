@@ -15,13 +15,20 @@ function copyDir(src, dest) {
   }
 }
 
+const htmlFiles = ['index.html', 'terms.html', 'policy.html'];
+
 ['public', 'dist'].forEach(dir => {
   const targetDir = path.join(__dirname, dir);
   fs.mkdirSync(targetDir, { recursive: true });
-  fs.copyFileSync(path.join(__dirname, 'index.html'), path.join(targetDir, 'index.html'));
+  htmlFiles.forEach(file => {
+    const srcFile = path.join(__dirname, file);
+    if (fs.existsSync(srcFile)) {
+      fs.copyFileSync(srcFile, path.join(targetDir, file));
+    }
+  });
   if (fs.existsSync(path.join(__dirname, 'css'))) copyDir(path.join(__dirname, 'css'), path.join(targetDir, 'css'));
   if (fs.existsSync(path.join(__dirname, 'js'))) copyDir(path.join(__dirname, 'js'), path.join(targetDir, 'js'));
   if (fs.existsSync(path.join(__dirname, 'images'))) copyDir(path.join(__dirname, 'images'), path.join(targetDir, 'images'));
 });
 
-console.log('Build complete: synchronized index.html and assets to root, public/, and dist/');
+console.log('Build complete: synchronized index.html, terms.html, policy.html, and assets to root, public/, and dist/');
